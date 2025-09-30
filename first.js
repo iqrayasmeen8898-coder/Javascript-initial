@@ -1,0 +1,10 @@
+// console.log( "Welcome to college");
+// console.log("sana");
+// console.log("javascript");
+// fullName = "sana";
+// console.log(fullName);
+let age = "25";
+console.log(age);
+let name = "tony stark";
+console.log(name);
+isFollow = true;
